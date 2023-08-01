@@ -1,0 +1,19 @@
+version: '3.1'
+
+services:
+  mailhog:
+    image: mailhog/mailhog:latest
+    restart: always
+    container_name: mailhog
+    environment:
+      MH_UI_WEB_PATH: mailhog
+    ports:
+      - 1025:1025 # smtp server
+      - 8085:8025 # web ui
+    networks:
+      - default
+      - express-mongo
+
+networks:
+  react-express:
+  express-mongo:

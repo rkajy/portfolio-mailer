@@ -1,0 +1,28 @@
+{
+    "name": "mailer",
+    "version": "1.0.0",
+    "description": "service de messagerie",
+    "main": "index.js",
+    "scripts": {
+        "dev": "nodemon server.js",
+        "start": "node server.js",
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [
+        "safe email",
+        "mailhog",
+        "nodejs",
+        "express"
+    ],
+    "author": "rado Andriamahakajy",
+    "license": "ISC",
+    "dependencies": {
+        "config": "^3.3.9",
+        "ejs": "^3.1.9",
+        "express": "^4.18.2",
+        "html-to-text": "^9.0.5",
+        "mailgen": "^2.0.27",
+        "nodemailer": "^6.9.4",
+        "nodemon": "^3.0.1"
+    }
+}

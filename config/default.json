@@ -4,5 +4,5 @@
       "smtp_port": 1025
     },
     "app_port": 3005,
-    "prefix_route": "api/v1"
+    "prefix_route": "/api/v1"
 }
